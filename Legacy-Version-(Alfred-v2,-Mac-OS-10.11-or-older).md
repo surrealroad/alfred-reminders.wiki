@@ -3,7 +3,8 @@ This page covers the usage of the legacy version of the workflow. If you are usi
 # Download
 * For Alfred v3, use this version: [Mac OS 10.11 Alfred v3](https://github.com/surrealroad/alfred-reminders/releases/tag/v63)
 * For Alfred v2, use this version: [Mac OS 10.11 Alfred v2](https://github.com/surrealroad/alfred-reminders/releases/tag/v60)
- 
+
+
 # Basic Usage
  
 To use, just type `r reminder_text` into Alfred. E.g. `r check out some of Alfred's other workflows` to find an existing reminder with the search text (Mac OS 10.8 or older only), or to create a new one.
