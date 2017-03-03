@@ -6,15 +6,15 @@ This page covers the usage of the legacy version of the workflow. If you are usi
 
 
 # Basic Usage
- 
+
 To use, just type `r reminder_text` into Alfred. E.g. `r check out some of Alfred's other workflows` to find an existing reminder with the search text (Mac OS 10.8 or older only), or to create a new one.
 
 Actioning an existing reminder marks it as complete.
  
 # Advanced Usage
- 
+
 (Mac OS 10.8 or older only) Hold `option` to view the new/existing reminder in Reminders.app, hold `control` to delete it instead of marking it complete.
- 
+
 To set a reminder for a specific date, use any of the following commands:
 * `r today release the hamsters into the wild`
 * `r tomorrow bring about financial ruin upon my enemies`
