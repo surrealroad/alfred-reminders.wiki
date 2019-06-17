@@ -6,10 +6,6 @@ This page covers the usage of the legacy version of the workflow. If you are usi
 
 # Installation
 
-Welcome to the alfred-reminders wiki!
-
-## Installation
-
 1. Download the files, resulting in an `alfred-reminders-60` folder
 2. In Alfred's settings, create a new workflow
 3. Right-click it and choose "Show in Finder"
