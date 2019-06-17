@@ -4,6 +4,16 @@ This page covers the usage of the legacy version of the workflow. If you are usi
 * For Alfred v3, use this version: [Mac OS 10.11 Alfred v3](https://github.com/surrealroad/alfred-reminders/releases/tag/v63)
 * For Alfred v2, use this version: [Mac OS 10.11 Alfred v2](https://github.com/surrealroad/alfred-reminders/releases/tag/v60)
 
+# Installation
+
+Welcome to the alfred-reminders wiki!
+
+## Installation
+
+1. Download the files, resulting in an `alfred-reminders-60` folder
+2. In Alfred's settings, create a new workflow
+3. Right-click it and choose "Show in Finder"
+4. Replace all the files in the folder with those from the download
 
 # Basic Usage
 
